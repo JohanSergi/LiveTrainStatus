@@ -78,7 +78,7 @@ const App = () => {
       <div className="container">
         <div className="movie">
           <div>
-            <p>{station1.actual_departure_time}</p>
+            <p>{station1.actual_arrival_time}</p>
           </div>
           <div>
             <span>{}</span>
